@@ -154,6 +154,141 @@ const letters = {
       "That's what I've finally come to understand. And that's what I want u to know.",
     ]
   }
+  ,
+  goodbye: {
+    label: "4TH LETTER",
+    title: "To Shark",
+    paragraphs: `Hi, Shark.
+
+If youre reading this, I hope youre doing okay.
+
+I dont know if this will be the last time youll ever visit this little place I made for u, but I want u to know that every part of it was created with genuine affection. Every detail, every page, every little thing I put together had a reason behind it, and that reason was u.
+
+I still remember how everything started. Two strangers who happened to cross paths on the internet, never knowing that a simple conversation would eventually become something meaningful. I initially wanted nothing more than friendship, but somewhere along the way, u became someone I genuinely looked forward to talking to.
+
+A year and months of talking. Maybe its just a number to other people, but to me, it was a collection of memories, conversations, laughter, little moments, and feelings that I never considered a waste of time.
+
+I dont regret meeting u. I dont regret getting to know u. And I certainly dont regret allowing myself to feel something genuine for u.
+
+I wont lie and say that everything was easy. There were moments when I felt confused, moments when I didnt understand what was happening, and moments when I wished we could simply sit down and communicate honestly instead of letting misunderstandings and uncertainties grow between us.
+
+When u told me that perhaps what u felt was only infatuation or attachment, it hurt. I wont pretend otherwise. Especially because I remembered the things we shared, the "magic word" we exchanged, and the times when we made each other believe that what we had was genuine.
+
+I questioned a lot of things. I wondered whether I misunderstood u, whether I expected too much, or whether the meaning I gave to our connection was different from yours.
+
+But I eventually realized that I cannot define your feelings for u. Only u know what u genuinely felt.
+
+I can only speak for myself, and I know that what I felt was real.
+
+I never expected u to be perfect. I never needed u to have everything figured out. I didnt need u to hide your insecurities, pretend to be okay, or become someone else just to make yourself worthy of affection.
+
+I wanted u to feel comfortable being yourself. Even on your difficult days, even when u were overthinking, even when u didnt know how to express what was bothering u.
+
+I wanted u to know that u didnt have to be flawless to deserve love.
+
+But somewhere along the way, I also learned that understanding someone has its limitations. I can be patient, but I cannot communicate on someones behalf. I can reassure someone, but I cannot remove every fear they carry. I can offer my understanding, but I cannot force someone to accept it.
+
+And I know I wasnt perfect either.
+
+There were times when I didnt understand things immediately. Sometimes I needed more time to process what was happening. Sometimes I struggled to find the right words, and perhaps there were moments when my actions didnt meet your expectations.
+
+If I ever made u feel unheard, pressured, or misunderstood, Im genuinely sorry. That was never what I wanted.
+
+I wasnt asking for perfection. I wasnt asking u to reciprocate every little thing I did. I simply wanted honesty, communication, and the willingness to understand each other.
+
+I wanted something where we could talk about uncomfortable things without being afraid that one conversation would ruin everything.
+
+I wanted something peaceful. Something where neither of us had to constantly guess where we stood.
+
+But I understand now that wanting something doesnt automatically mean two people are ready for the same thing.
+
+I noticed the distance, and I will respect it.
+
+I wont chase u for explanations. I wont force conversations, and I wont keep finding ways to reach u just because I miss u. Not because I suddenly stopped caring, but because I understand that caring about someone also means respecting their decisions.
+
+I wont turn this into a reason to hate u, either.
+
+U were someone I genuinely wanted to keep in my life. And even though things didnt turn out the way I hoped, I dont want to erase the good memories just because the ending hurts.
+
+Maybe there will still be days when something reminds me of u. Maybe Ill hear a familiar song u suggested, see something that we used to talk about, or remember one of our random conversations.
+
+And thats okay.
+
+I can miss u without disturbing your peace. I can appreciate what we had without demanding that it become something more. I can acknowledge that u once meant so much to me while still allowing myself to move forward.
+
+And honestly, I know there are things Ill miss more than I can explain.
+
+Ill miss your voice. Ill miss hearing u talk about random things, even when I probably didnt have anything interesting to say HAHAHA. Ill miss the way our conversations could make an ordinary day feel a little less ordinary. Ill miss your little reactions, your jokes, and those moments when I just wanted to keep listening to u.
+
+tsaka baka hanapin ako ni quesha teh pano na yan? char lng.
+
+I might even catch myself wishing I could hear your voice one more time. But I know some things are better left as memories now.
+
+I also hope u learn to be kinder to yourself.
+
+U dont have to punish yourself whenever things go wrong. U dont have to believe that u need to be flawless for someone to love u. Ure allowed to make mistakes, have insecurities, and experience difficult emotions.
+
+But I hope u also learn that honesty matters. People who care about u deserve to understand what ure feeling, even when the truth is uncomfortable. Silence and uncertainty can hurt just as much as the answers were afraid to give.
+
+I hope u find the courage to communicate instead of carrying everything alone.
+
+And I hope that someday, u experience a kind of love that doesnt make u feel like u constantly have to protect yourself from being hurt.
+
+As for me, Ill be okay. Maybe not immediately, and maybe not every day, but Ill get there.
+
+I dont want this experience to make me afraid of being honest again. I dont want to become someone who is scared to express affection because things didnt work out this time.
+
+I still want to believe that sincerity is worth something. I still want to believe that love can be peaceful, that communication can make difficult things easier, and that two people can choose to understand each other without making everything a battle.
+
+And before I end this, theres something about this website that I want u to remember.
+
+I made this little place because I wanted to create something that wasnt just another message or another confession. I wanted to put some of my feelings into something tangible, something that could hold the memories and little details that words alone sometimes couldnt express.
+
+As long as this website remains alive and accessible, it will always have been u.
+
+Every page, every detail, every little effort I put into making this place was made with u in mind. It will remain a little piece of a chapter in my life that I genuinely treasured.
+
+U dont have to visit it again. U dont have to unlock it, read everything, or even remember that it exists.
+
+I just wanted u to know that somewhere on the internet, theres a little place I built for someone who once meant so much to me.
+
+And no matter how our story turned out, that will always be true.
+
+Thank u, Shark.
+
+Thank u for the random conversations, the laughter, the little jokes, the memories, and the opportunity to know u beyond a screen. I also wish I got to know u beyond that screen, in person HAHAHA. I used to imagine what it would be like to finally see u, hear u without a screen between us, spend time together, and experience those ordinary little moments that we could never really have through messages. Nothing extravagant, just being able to share the same place and make memories outside the internet. I would have loved that, honestly. But things didnt happen that way, and thats okay. I respect that.
+
+And if Im being honest, I would have loved to hear your voice in person, too. HAHAHAHA. Guess thats one of those little what ifs Ill keep to myself.
+
+I respect you so much, and maybe thats also one of the reasons why I love you so much. If your decision is to pull yourself back, to choose distance, or to walk away from what we had, I will respect that. Not because it doesnt hurt, but because I understand that you have the right to choose what you think is best for yourself.
+
+More than anything, what I genuinely want for you is to be happy, to feel free, and to have peace of mind. I want you to live without feeling pressured, without carrying guilt, and without having to worry about how your decisions might affect me. I want you to be able to choose what makes your heart feel at ease, even if that choice means choosing a path where I am no longer part of you(wow na para bang).
+
+Please dont ever feel like you have to stay just because you know how much I love you. You deserve to be happy without feeling obligated to return someone's feelings. You deserve freedom without having to explain every decision, and you deserve peace without constantly worrying about hurting someone else. If stepping back is what gives you those things, then I would rather respect your choice than become another reason why you cannot have them.
+
+I may not be part of the happiness you find, but I sincerely hope you find it. Thats what I have always wanted for you.
+
+I hope u achieve everything youve been working toward. I hope life becomes kinder to u. I hope u find peace within yourself, and I hope u never feel that u have to become someone else just to deserve happiness.
+
+I dont know what the future holds. Maybe our paths will cross again someday, or maybe this is where our story ends. Either way, I wont force an ending or demand a different one.
+
+If this is goodbye, then let it be a genuine one.
+
+U were once someone I genuinely wanted to keep, and I hope u never doubt that my intentions were sincere.
+
+Take care of yourself, Shark.
+
+Be happy. Be gentle with yourself. And please dont forget that u never had to be perfect to be loved.
+
+And please dont forget to smile, okay? HAHAHAHA. I hope u find plenty of reasons to do that, even on days when things feel heavy.
+
+Thats enough kay hirap na ako mag type tumutulo ang sipon ko kaka iyak
+
+
+
+Deybb`.split("\n\n")
+  }
+
 };
 
 
@@ -165,24 +300,6 @@ const body = document.querySelector("#letter-body");
 const signoff = document.querySelector("#letter-signoff");
 const closeButton = document.querySelector(".close-letter");
 const bouquet = document.querySelector("#bouquet-surprise");
-const envelopeSection = document.querySelector("#envelopes");
-
-// Create a close button at the bottom of each letter.
-const bottomCloseButton = document.createElement("button");
-
-bottomCloseButton.type = "button";
-bottomCloseButton.className = "button-link letter-bottom-close";
-bottomCloseButton.textContent = "Close this letter";
-
-bottomCloseButton.style.cursor = "pointer";
-bottomCloseButton.style.border = "0";
-
-bottomCloseButton.setAttribute(
-  "aria-label",
-  "Close this letter and return to the envelopes"
-);
-
-signoff.insertAdjacentElement("afterend", bottomCloseButton);
 const openedLetters = new Set();
 let bouquetRevealed = false;
 
@@ -199,37 +316,44 @@ function revealBouquet() {
   }, 80);
 }
 
-function closeLetter() {
-  panel.hidden = true;
+// AUDIO FOR THE FOURTH ENVELOPE
+const finalLetterAudio = new Audio("./audio/last-letter.mp3");
 
-  cards.forEach(card => {
-    card.setAttribute("aria-expanded", "false");
+finalLetterAudio.preload = "auto";
+finalLetterAudio.loop = true;
+
+function playFinalLetterAudio() {
+  finalLetterAudio.currentTime = 0;
+
+  finalLetterAudio.play().catch(error => {
+    console.log("Audio playback was blocked:", error);
   });
+}
 
+function stopFinalLetterAudio() {
+  finalLetterAudio.pause();
+  finalLetterAudio.currentTime = 0;
+}
+
+// CLOSE LETTER FUNCTION
+function closeLetter() {
+  stopFinalLetterAudio();
+
+  panel.hidden = true;
+  cards.forEach(card => card.setAttribute("aria-expanded", "false"));
   revealBouquet();
-
-  // If all letters are read, let the bouquet reveal itself.
-  if (bouquetRevealed && bouquet && !bouquet.hidden) {
-    return;
-  }
-
-  // Otherwise, return to the envelope section.
-  const reduceMotion = window.matchMedia(
-    "(prefers-reduced-motion: reduce)"
-  ).matches;
-
-  window.setTimeout(() => {
-    envelopeSection.scrollIntoView({
-      behavior: reduceMotion ? "auto" : "smooth",
-      block: "start"
-    });
-  }, 80);
 }
 
 cards.forEach(card => {
   card.addEventListener("click", () => {
     const letter = letters[card.dataset.letter];
     if (!letter) return;
+
+    if (card.dataset.letter === "goodbye") {
+      playFinalLetterAudio();
+    } else {
+      stopFinalLetterAudio();
+    }
 
     // Count a letter as read when she opens it and then closes the letter panel.
     openedLetters.add(card.dataset.letter);
@@ -251,7 +375,7 @@ cards.forEach(card => {
 });
 
 closeButton.addEventListener("click", closeLetter);
-bottomCloseButton.addEventListener("click", closeLetter);
+document.querySelector(".close-letter-bottom").addEventListener("click", closeLetter);
 
 document.addEventListener("keydown", event => {
   if (event.key === "Escape" && !panel.hidden) closeLetter();

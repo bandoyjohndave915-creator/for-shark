@@ -1,30 +1,10 @@
 <!doctype html>
 <html lang="en">
 <head>
-  
-<script>
-  window.va = window.va || function () {
-    (window.vaq = window.vaq || []).push(arguments);
-  };
-</script>
-<script defer src="/_vercel/insights/script.js"></script>
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4eee4">
-  <title>A little note</title>
-  <meta name="description" content="A small personal page.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="A little note">
-  <meta property="og:description" content="A small personal page.">
-  <meta property="og:url" content="https://for-shark.vercel.app/">
-  <meta property="og:image" content="https://for-shark.vercel.app/preview.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="A little note">
-  <meta name="twitter:description" content="A small personal page.">
-  <meta name="twitter:image" content="https://for-shark.vercel.app/preview.png">
+  <title>for shark 🦈</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -100,7 +80,7 @@
 
     <section class="envelope-section" id="envelopes">
       <div class="section-heading">
-        <p class="eyebrow">THREE LITTLE ENVELOPES</p>
+        <p class="eyebrow">FOUR LITTLE ENVELOPES</p>
         <h2>open whichever one you want</h2>
         <p>Each envelope has things I'd like to say. There's no order and no hidden expectation.</p>
       </div>
@@ -124,6 +104,12 @@
           <span class="envelope-subtitle">Thank You</span>
           <span class="open-hint">click to open ↗</span>
         </button>
+        <button class="envelope-card" data-letter="goodbye" aria-controls="letter-panel" aria-expanded="false">
+          <span class="envelope envelope-green" aria-hidden="true"><span class="envelope-flap"></span><span class="envelope-heart">♡</span></span>
+          <span class="envelope-title">4TH LETTER</span>
+          <span class="envelope-subtitle">What I Wanna Say</span>
+          <span class="open-hint">click to open ↗</span>
+        </button>
       </div>
 
       <article class="letter-panel" id="letter-panel" hidden aria-live="polite">
@@ -132,6 +118,7 @@
         <h3 id="letter-title">A straightforward apology</h3>
         <div class="letter-body" id="letter-body"></div>
         <div class="letter-signoff" id="letter-signoff">— Deybb</div>
+        <button class="close-letter-bottom" type="button">Close Envelope</button>
       </article>
 
       <section class="bouquet-surprise" id="bouquet-surprise" hidden aria-live="polite" aria-labelledby="bouquet-title">
